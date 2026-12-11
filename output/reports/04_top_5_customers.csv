@@ -1,0 +1,6 @@
+customer_id,customer_name,city,state,total_orders,total_items,total_purchase_value
+CUST_FE81BB32,Henrique Fernandes,Sao Paulo,SP,5,5,1535.4
+CUST_5E8F38A9,Aline Santos,Feira De Santana,BA,5,5,994.8
+CUST_08E5B38D,Isabela Almeida,Joao Pessoa,PB,4,4,866.79
+CUST_3E43E610,Lucas Silva,Praia Grande,SP,9,10,817.05
+CUST_47C1A303,Vanessa Souza,Jandira,SP,6,6,786.7

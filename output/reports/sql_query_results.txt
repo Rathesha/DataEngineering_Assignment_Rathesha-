@@ -1,0 +1,133 @@
+
+=== Q1: Total Successful Orders & Sales Revenue ===
+SELECT
+COUNT(order_id) AS successful_orders,
+ROUND(SUM(order_value), 2) AS total_sales_revenue,
+ROUND(AVG(order_value), 2) AS avg_order_value
+FROM combined_sales
+WHERE payment_status = 'Success';
+--- Result ---
+ successful_orders  total_sales_revenue  avg_order_value
+               178              16891.8             94.9
+
+=== Q2: Monthly Sales Revenue (Chronological) ===
+SELECT
+year_month,
+COUNT(order_id) AS order_count,
+ROUND(SUM(order_value), 2) AS monthly_revenue
+FROM combined_sales
+WHERE payment_status = 'Success'
+GROUP BY year_month
+ORDER BY year_month ASC;
+--- Result ---
+year_month  order_count  monthly_revenue
+   2017-06            2            73.89
+   2017-07            7           703.49
+   2017-08           18          1385.07
+   2017-09           11          1452.29
+   2017-10           12          1096.64
+   2017-11           21          2005.46
+   2017-12           19          1638.70
+   2018-01           13           992.39
+   2018-02           20          1356.22
+   2018-03           14          1184.97
+   2018-04            9          1078.49
+   2018-05           10          1138.24
+   2018-06            7          1721.87
+   2018-07            5           299.20
+   2018-08           10           764.88
+
+=== Q3: Top 5 Product Categories by Revenue ===
+SELECT
+category,
+SUM(quantity) AS units_sold,
+ROUND(SUM(order_value), 2) AS category_revenue
+FROM combined_sales
+WHERE payment_status = 'Success'
+GROUP BY category
+ORDER BY category_revenue DESC
+LIMIT 5;
+--- Result ---
+      category  units_sold  category_revenue
+ Watches Gifts          22           2947.29
+ Health Beauty          24           2092.11
+Bed Bath Table          24           1899.78
+    Cool Stuff          12           1657.26
+Sports Leisure          17           1256.56
+
+=== Q4: Top 5 Customers by Total Purchase Value ===
+SELECT
+customer_id,
+customer_name,
+city,
+COUNT(order_id) AS total_orders,
+ROUND(SUM(order_value), 2) AS total_spent
+FROM combined_sales
+WHERE payment_status = 'Success'
+GROUP BY customer_id, customer_name, city
+ORDER BY total_spent DESC
+LIMIT 5;
+--- Result ---
+  customer_id      customer_name             city  total_orders  total_spent
+CUST_FE81BB32 Henrique Fernandes        Sao Paulo             5      1535.40
+CUST_5E8F38A9       Aline Santos Feira De Santana             5       994.80
+CUST_08E5B38D    Isabela Almeida      Joao Pessoa             4       866.79
+CUST_3E43E610        Lucas Silva     Praia Grande             9       817.05
+CUST_47C1A303      Vanessa Souza          Jandira             6       786.70
+
+=== Q5: Sales by State (Region) with Minimum 2 Orders ===
+SELECT
+state,
+COUNT(order_id) AS total_orders,
+ROUND(SUM(order_value), 2) AS total_revenue
+FROM combined_sales
+WHERE payment_status = 'Success'
+GROUP BY state
+HAVING COUNT(order_id) >= 2
+ORDER BY total_revenue DESC;
+--- Result ---
+state  total_orders  total_revenue
+   SP            74        7186.36
+   MG            29        2436.03
+   PE            13        1394.39
+   RJ            17        1293.15
+   BA             8        1241.50
+   PB             5         966.69
+   RS             4         460.79
+   MA             5         368.87
+   DF             4         294.38
+   PR             5         273.10
+   CE             3         268.69
+   SC             2         245.98
+   ES             6         235.08
+
+=== Q6: Payment Success vs Failed Counts ===
+SELECT
+payment_status,
+COUNT(payment_id) AS payment_count,
+ROUND(SUM(order_value), 2) AS total_order_value
+FROM combined_sales
+GROUP BY payment_status
+ORDER BY payment_count DESC;
+--- Result ---
+payment_status  payment_count  total_order_value
+       Success            178           16891.80
+        Failed             22            4315.03
+
+=== Q7: Revenue Breakdown by Payment Method ===
+SELECT
+payment_method,
+COUNT(order_id) AS successful_orders,
+ROUND(SUM(order_value), 2) AS total_revenue,
+ROUND(AVG(order_value), 2) AS avg_order_value
+FROM combined_sales
+WHERE payment_status = 'Success'
+GROUP BY payment_method
+ORDER BY total_revenue DESC;
+--- Result ---
+payment_method  successful_orders  total_revenue  avg_order_value
+   Credit Card                121       11991.16            99.10
+        Boleto                 32        3415.42           106.73
+       Voucher                 15         880.02            58.67
+    Debit Card                  9         548.21            60.91
+       Unknown                  1          56.99            56.99

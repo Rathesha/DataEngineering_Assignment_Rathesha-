@@ -1,0 +1,6 @@
+payment_method,successful_orders,total_revenue,avg_order_value
+Credit Card,121,11991.16,99.1
+Boleto,32,3415.42,106.73
+Voucher,15,880.02,58.67
+Debit Card,9,548.21,60.91
+Unknown,1,56.99,56.99

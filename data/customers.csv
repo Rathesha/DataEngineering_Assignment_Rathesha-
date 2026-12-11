@@ -1,0 +1,111 @@
+customer_id,customer_name,city,state
+CUST_8D50F5EA,Felipe Soares,Sao Paulo,SP
+CUST_9CC5A07F,Vanessa Ferreira,Rio De Janeiro,RJ
+CUST_74CB1AD7,Camila Ribeiro,Sao Paulo,SP
+CUST_3E43E610,Lucas Silva,Praia Grande,SP
+CUST_FE81BB32,Henrique Fernandes,Sao Paulo,SP
+CUST_CA77025E,Gustavo Pereira,Recife,PE
+CUST_35ECDF68,Rodrigo Rodrigues,Sao Luis,MA
+CUST_1B6C7548,Leonardo Rodrigues,Ituiutaba,MG
+CUST_08E5B38D,Isabela Almeida,Joao Pessoa,PB
+CUST_DE34B161,Natália Pereira,Santo Andre,SP
+CUST_394AC4DE,Leonardo Ferreira,Sao Paulo,SP
+CUST_5E8F38A9,Aline Santos,Feira De Santana,BA
+CUST_56C8638E,Gabriel Oliveira,Guaxupe,MG
+CUST_6469F99C,Felipe Barbosa,Santos,SP
+CUST_47C1A303,Vanessa Souza,Jandira,SP
+CUST_B4E4F24D,Larissa Fernandes,Juiz De Fora,MG
+CUST_F0E310A6,Rafael Barbosa,Vitoria,ES
+CUST_DC813062,Lucas Lopes,Garanhuns,PE
+CUST_D1E83176,Bruno Ferreira,Rio De Janeiro,RJ
+CUST_3EDB4054,Leonardo Almeida,Praia Grande,SP
+CUST_80CF7067,Vanessa Ferreira,Belo Horizonte,MG
+CUST_1C958DFB,Renata Santos,Ocara,CE
+CUST_1FEE762E,Vinícius Souza,Sao Paulo,SP
+CUST_3EBD4C11,Renata Vieira,Vila Velha,ES
+CUST_31D9F06A,Gustavo Santos,Birigui,SP
+CUST_52D2C4F7,Patrícia Soares,Feira De Santana,BA
+CUST_DBA4AD44,Leonardo Vieira,Barra Mansa,RJ
+CUST_DB16B79A,Bruno Souza,Santa Luzia,MG
+CUST_B7AF8D54,Vinícius Soares,Rio Das Ostras,RJ
+CUST_FB70DB26,Henrique Ribeiro,Joao Monlevade,MG
+CUST_D1BC91F7,Juliana Gomes,Brasilia,DF
+CUST_FC07F4A6,Leonardo Carvalho,Valparaiso De Goias,GO
+CUST_9BFF77A7,Letícia Barbosa,Teutonia,RS
+CUST_EF64A53B,Natália Costa,Lorena,SP
+CUST_D056B11B,Beatriz Martins,Paracambi,RJ
+CUST_48E5FA6E,Rodrigo Carvalho,Brasilia,DF
+CUST_FB287BAE,Daniel Costa,Rio De Janeiro,RJ
+CUST_05AF5B89,Beatriz Fernandes,Belo Horizonte,MG
+CUST_4AE7F086,Rafael Barbosa,Belford Roxo,RJ
+CUST_57760BBB,Fernanda Santos,Cerro Largo,RS
+CUST_73254F21,Juliana Rodrigues,Sao Paulo,SP
+CUST_CF559D0A,Leonardo Lopes,Belo Horizonte,MG
+CUST_B02FDD2B,Larissa Almeida,Jacobina,BA
+CUST_8FE805D1,Carolina Fernandes,Humaita,AM
+CUST_65D7C090,Eduardo Ribeiro,Pindamonhangaba,SP
+CUST_17058581,Camila Almeida,Niteroi,RJ
+CUST_3D384508,Thiago Lopes,Sao Jose Do Rio Preto,SP
+CUST_8CD85274,Thiago Fernandes,Pindamonhangaba,SP
+CUST_7B3D5E98,Felipe Gomes,Rio De Janeiro,RJ
+CUST_EE8A9B1D,Camila Soares,Foz Do Iguacu,PR
+CUST_282AE7BE,Bruno Gomes,Brasilia,DF
+CUST_34471A8E,Matheus Soares,Belo Horizonte,MG
+CUST_DD54DC71,Natália Barbosa,Niteroi,RJ
+CUST_98245ED8,Daniel Carvalho,Itapetininga,SP
+CUST_5078B162,Felipe Silva,Palotina,PR
+CUST_0FD475ED,Amanda Lopes,Maracanau,CE
+CUST_29530DC2,Rodrigo Lopes,Rio De Janeiro,RJ
+CUST_FF9C5DFF,Juliana Ferreira,Araras,SP
+CUST_35939CF8,Rafael Almeida,Brodowski,SP
+CUST_16E0C92F,Renata Souza,Belo Horizonte,MG
+CUST_57424153,Mariana Souza,Medianeira,PR
+CUST_BAEBFE95,Renata Soares,Governador Valadares,MG
+CUST_1A8A707F,Fernanda Barbosa,Sao Paulo,SP
+CUST_108B1A74,Gustavo Rodrigues,Blumenau,SC
+CUST_8964628F,Fernanda Pereira,Marica,RJ
+CUST_F1479C7C,Eduardo Ferreira,Osasco,SP
+CUST_4628EB5D,Beatriz Pereira,Sao Bernardo Do Campo,SP
+CUST_76E697CD,Renata Silva,Campinas,SP
+CUST_84FFCCC9,Aline Carvalho,Francisco Beltrao,PR
+CUST_63886F94,Thiago Santos,Sao Paulo,SP
+CUST_4BE74012,Vinícius Carvalho,Cabo Frio,RJ
+CUST_63EBF3D1,Letícia Vieira,Sao Jose Dos Campos,SP
+CUST_87A50A42,Rodrigo Pereira,Sao Paulo,SP
+CUST_C2691D1E,Vinícius Pereira,Sao Jose Do Rio Preto,SP
+CUST_8EA097B1,Patrícia Lopes,,SP
+CUST_23D4170A,Felipe Soares,Barra De Sao Francisco,ES
+CUST_B830BEDF,Patrícia Rodrigues,Arealva,SP
+CUST_903EF815,Vanessa Almeida,Uberaba,MG
+CUST_BEB5288C,Diego Pereira,Borborema,SP
+CUST_587B326B,Natália Almeida,Cotia,SP
+CUST_71511CFE,Diego Almeida,Florianopolis,SC
+CUST_19858289,Camila Costa,Sao Paulo,SP
+CUST_8F846B30,Felipe Gomes,Muliterno,RS
+CUST_923BD123,Renata Gomes,Nova Erechim,SC
+CUST_251FCF42,Diego Lima,Sao Paulo,SP
+CUST_C78C4F7A,Lucas Barbosa,Belo Horizonte,MG
+CUST_AC98F913,Larissa Alves,Lauro De Freitas,BA
+CUST_B7202A7F,Juliana Ferreira,Joao Pessoa,PB
+CUST_A3057829,Renata Almeida,Brasilia,DF
+CUST_6378BF53,Fernanda Gomes,Porto Feliz,SP
+CUST_02578A30,Henrique Almeida,Belford Roxo,RJ
+CUST_805E5A31,Mariana Rodrigues,Niteroi,RJ
+CUST_1E07EE35,Fernanda Silva,Pouso Alegre,MG
+CUST_2B055D03,Juliana Barbosa,Sao Paulo,SP
+CUST_C60C5563,Carolina Lima,Sao Paulo,SP
+CUST_8967E8AF,Isabela Ferreira,Francisco Dumont,MG
+CUST_8C532C86,Diego Costa,Rio De Janeiro,RJ
+CUST_9E37889F,Fernanda Barbosa,Ribeirao Das Neves,MG
+CUST_A9E070F6,Rodrigo Gomes,Belo Horizonte,MG
+CUST_2E8DC4D9,Patrícia Souza,Bom Jesus,PI
+CUST_4A6FFF62,Vinícius Santos,Curitiba,PR
+CUST_60D23AEC,Lucas Alves,Belo Horizonte,MG
+CUST_5521C1E3,Fernanda Gomes,Fortaleza,CE
+CUST_6F02DC88,Rafael Costa,Curitiba,PR
+CUST_B4D5ACFF,Vanessa Fernandes,Erechim,RS
+CUST_4D1373A0,Diego Carvalho,Sao Paulo,SP
+CUST_02F3CC68,Vinícius Alves,Curitiba,PR
+CUST_294F1FFD,Renata Martins,Carapicuiba,SP
+CUST_8D50F5EA,Felipe Soares,Sao Paulo,SP
+CUST_3E43E610,Lucas Silva,Praia Grande,SP

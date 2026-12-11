@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+raw_olist/
+.venv/
+venv/
+output/pipeline_run_log.txt
